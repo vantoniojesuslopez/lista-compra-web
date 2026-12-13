@@ -1,6 +1,6 @@
 # Lista Compra · Como se usa
 
-Guia rápido com os ecrãs da app. Os números vermelhos de cada imagem são os botões explicados ao lado.
+Guia rápido com os ecrãs da app. Os números roxos de cada imagem são os botões explicados ao lado.
 Alguma dúvida que não esteja aqui? Escreve-nos para **listcomprapp@gmail.com**.
 
 1. [O ecrã inicial](#1-o-ecrã-inicial)
@@ -18,18 +18,18 @@ Alguma dúvida que não esteja aqui? Escreve-nos para **listcomprapp@gmail.com**
 
 <img src="img/pt/inicio.jpg" width="260" align="right" alt="Ecrã inicial">
 
-① **O carrinho do teu supermercado**: toca para ver os produtos e fazer a lista. O número verde diz quantos produtos
-já apontaste.
+① **Leitor de códigos**: lê o código de barras de um produto e diz-te se é saudável.
 
-② **Leitor de códigos**: lê o código de barras de um produto e diz-te se é saudável.
+② **aA**: muda o tamanho da letra (4 tamanhos).
 
-③ **aA**: muda o tamanho da letra (4 tamanhos).
+③ **Listas em preparação**: as listas que começaste e ainda não guardaste.
 
-④ **Listas em preparação**: as listas que começaste e ainda não guardaste.
+④ **Supermercados perto de ti**: o supermercado mais perto e como lá chegar.
 
-⑧ **Supermercados perto de ti**: o supermercado mais perto e como lá chegar.
+⑤ **O carrinho do teu supermercado**: toca para ver os produtos e fazer a lista. O número em cima à direita diz
+quantos produtos já apontaste.
 
-Em baixo, os três separadores: ⑤ **Supermercados**, ⑥ **As minhas listas** e ⑦ **Despesas**.
+Em baixo, os três separadores: ⑥ **Supermercados**, ⑦ **As minhas listas** e ⑧ **Despesas**.
 
 <br clear="right">
 
@@ -37,14 +37,14 @@ Em baixo, os três separadores: ⑤ **Supermercados**, ⑥ **As minhas listas** 
 
 <img src="img/pt/super.jpg" width="260" align="right" alt="Produtos do supermercado">
 
-① **Separadores**: os corredores do supermercado. Desliza para ver mais.
+① **Microfone**: dita a lista ([secção 3](#3-ditar-a-lista-com-a-voz)).
 
 ② **Pesquisar**: escreve o que queres. Tanto faz com ou sem acentos, no plural ou no singular, e se te enganares numa
 letra a app sugere o que querias dizer.
 
-③ **Microfone**: dita a lista ([secção 3](#3-ditar-a-lista-com-a-voz)).
+③ **Sem glúten, sem lactose e sem açúcar**: filtram os produtos segundo a rotulagem.
 
-④ **Sem glúten, sem lactose e sem açúcar**: filtram os produtos segundo a rotulagem.
+④ **Separadores**: os corredores do supermercado. Desliza para ver mais.
 
 ⑤ **Toca num produto para o adicionar**. A linha fica colorida e aparecem **−** e **+** para mudar a quantidade.
 
@@ -63,9 +63,11 @@ guardado no separador **⭐ Os teus produtos** desse supermercado para a próxim
 
 Em **A tua lista**:
 
-① Toca num produto para mudar a quantidade ou retirá-lo. Com **Produto próprio** adicionas algo escrito à mão.
+① Toca num produto para mudar a quantidade ou retirá-lo.
 
 ② **Guardar**: dá um nome à lista e fica guardada em **As minhas listas**.
+
+③ **Produto próprio**: adiciona algo escrito à mão.
 
 <br clear="right">
 
@@ -74,7 +76,8 @@ Em **A tua lista**:
 <img src="img/pt/voz.jpg" width="260" align="right" alt="Ditar a lista">
 
 Carrega no **microfone** e diz o que precisas, por exemplo: *«dois litros de leite, uma dúzia de ovos, pão e papel
-higiénico»*. Podes fazer pausas: continua a ouvir até carregares no botão vermelho **■**.
+higiénico»*. Podes fazer pausas para pensar. Quando acabares, carrega no botão vermelho **■** e revê o que a app
+percebeu:
 
 ① Tira a marca do que não quiseres adicionar.
 
@@ -92,14 +95,15 @@ Em **As minhas listas** › **Lista por voz** apontas uma lista tal como a dizes
 
 Abre a lista em **As minhas listas**. O ecrã não se apaga enquanto está aberta.
 
-① **Toca num produto para o riscar**: desce para **No carrinho** e o desenho voa para o carrinho. Se te enganares,
-toca nele aí e volta ao seu lugar. Para mudar a quantidade ou apagá-lo, **mantém-no carregado**.
+① **Menu ⋮**: mais opções (em baixo).
 
-② O **carrinho** conta o que levas.
+② **Toca num produto para o riscar**: desce para **No carrinho** e o desenho voa para o carrinho. Se te enganares,
+toca nele aí e volta ao seu lugar. Para mudar a quantidade ou apagá-lo, **mantém-no carregado**: em cima aparecem
+**−**, **+** e o caixote do lixo.
 
-③ **Compra feita: registar talão** ao pagar ([secção 5](#5-registar-o-talão-e-ver-as-despesas)).
+③ O **carrinho** conta o que levas.
 
-④ **Menu ⋮**: mais opções.
+④ **Compra feita: registar talão** ao pagar ([secção 5](#5-registar-o-talão-e-ver-as-despesas)).
 
 <br clear="right">
 
@@ -150,15 +154,14 @@ Toca num talão para ver a foto, **corrigi-lo** (lápis) ou **enviar a foto**.
 
 <img src="img/pt/mis_listas.jpg" width="260" align="right" alt="As minhas listas">
 
-① As tuas **listas guardadas**: toca para ir às compras.
+① **Conta partilhada**: a mesma lista nos telemóveis de casa ([secção 9](#9-outro-supermercado-definições-e-premium)).
 
 ② **Lista por voz**: dita uma lista tal e qual, sem supermercado.
 
-③ **Colar recebida**: se alguém te enviar uma lista por WhatsApp a partir do Lista Compra, copia a mensagem inteira e
-carrega aqui. Fica guardada com os mesmos produtos.
+③ **Colar recebida**: se alguém te enviar uma lista por WhatsApp a partir do Lista Compra, mantém a mensagem
+carregada, toca em «Copiar» e depois neste botão. Fica guardada com os mesmos produtos.
 
-④ **Conta partilhada** (Premium): a mesma lista nos telemóveis de casa
-([secção 9](#9-outro-supermercado-definições-e-premium)).
+④ As tuas **listas guardadas**: toca para ir às compras.
 
 <br clear="right">
 
@@ -202,9 +205,9 @@ carrinho para a mudar ou eliminar.
 
 ② **Plano Premium** e ③ **Definições**.
 
-④ **Ajuda**: este guia.
+④ **Mudar país e idioma** (Portugal / Espanha).
 
-⑤ **Mudar país e idioma** (Portugal / Espanha).
+⑤ **Ajuda**: este guia.
 
 <br clear="right">
 
@@ -224,12 +227,23 @@ carrinho para a mudar ou eliminar.
 O **Premium** partilha as compras com quem vive contigo (até **5 telemóveis**): a mesma lista em todos os telemóveis
 (se alguém risca algo, os outros veem), cópia na nuvem e o aviso do dia das compras para todos.
 
-1. ① **Adere ao Premium** (por mês ou por ano).
-2. **Criar conta partilhada** e escreve o teu nome.
-3. Envia o **código de 12 letras** aos outros.
-4. Eles: **Plano Premium** › **Criar ou entrar numa conta partilhada** › **Juntar-me com um código**.
+① **Adere ao Premium** por ano ou ② por mês. Paga-se com o Google Play.
+
+③ **Juntar-me com um código**: para os outros de casa, que não pagam.
 
 **Basta uma pessoa pagar**: os outros entram de graça.
+
+<br clear="right">
+
+<img src="img/pt/nube.jpg" width="260" align="right" alt="Conta partilhada">
+
+Para criar a conta partilhada, em **As minhas listas** toca na **nuvem** ☁:
+
+① Escreve **o teu nome** (os outros da conta vão vê-lo).
+
+② **Criar conta partilhada**. A app dá-te um **código de 12 letras** para o enviares por WhatsApp.
+
+③ Os outros tocam na nuvem no telemóvel deles › **Juntar-me com um código** e escrevem-no.
 
 <br clear="right">
 
