@@ -1,6 +1,6 @@
 # Política de privacidade da Lista Compra
 
-App para Android · última atualização: 9 de dezembro de 2026
+App para Android · última atualização: 12 de dezembro de 2026
 
 ## Responsável
 
@@ -36,9 +36,10 @@ fora do Espaço Económico Europeu, seria com as garantias exigidas pelo RGPD (c
 
 ## Premium e pagamentos
 
-Os pagamentos do Premium são geridos pelo Google Play: não recebemos os seus dados de pagamento. A app só
-pergunta ao Google Play se a sua subscrição está ativa e, se usar a conta partilhada, regista nela o dia em que
-foi confirmada, para que valha para todos os telemóveis da conta. A subscrição cancela-se no Google Play.
+Os pagamentos do Premium são geridos pelo Google Play: não recebemos os seus dados de pagamento. A app pergunta ao
+Google Play se a sua subscrição está ativa. Se usar a conta partilhada, a app envia ao nosso servidor o identificador
+da compra (não os seus dados de pagamento) para que o servidor confirme com o Google Play que está paga e valha para
+todos os telemóveis da conta; é guardado enquanto a conta existir. A subscrição cancela-se no Google Play.
 
 ## Permissões
 
