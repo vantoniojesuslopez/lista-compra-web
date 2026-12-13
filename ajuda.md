@@ -1,144 +1,245 @@
 # Lista Compra · Como se usa
 
-Guia rápido para fazer a lista de compras com o Lista Compra. Se tiveres alguma dúvida que não esteja aqui,
-escreve-nos para **listcomprapp@gmail.com**.
+Guia rápido com os ecrãs da app. Os números vermelhos de cada imagem são os botões explicados ao lado.
+Alguma dúvida que não esteja aqui? Escreve-nos para **listcomprapp@gmail.com**.
 
-## Índice
-
-1. [Primeiros passos](#1-primeiros-passos)
+1. [O ecrã inicial](#1-o-ecrã-inicial)
 2. [Fazer uma lista](#2-fazer-uma-lista)
 3. [Ditar a lista com a voz](#3-ditar-a-lista-com-a-voz)
 4. [No supermercado: riscar o que apanhas](#4-no-supermercado-riscar-o-que-apanhas)
-5. [Registar o talão e ver os gastos](#5-registar-o-talão-e-ver-os-gastos)
-6. [Partilhar uma lista](#6-partilhar-uma-lista)
+5. [Registar o talão e ver as despesas](#5-registar-o-talão-e-ver-as-despesas)
+6. [As minhas listas e partilhar](#6-as-minhas-listas-e-partilhar)
 7. [Ler o código de barras](#7-ler-o-código-de-barras)
 8. [Supermercados perto de ti](#8-supermercados-perto-de-ti)
-9. [O teu próprio supermercado](#9-o-teu-próprio-supermercado)
-10. [Definições](#10-definições)
-11. [Premium: conta partilhada](#11-premium-conta-partilhada)
-12. [Perguntas frequentes](#12-perguntas-frequentes)
+9. [Outro supermercado, Definições e Premium](#9-outro-supermercado-definições-e-premium)
+10. [Perguntas frequentes](#10-perguntas-frequentes)
 
----
+## 1. O ecrã inicial
 
-## 1. Primeiros passos
+<img src="img/pt/inicio.jpg" width="260" align="right" alt="Ecrã inicial">
 
-- Na primeira vez escolhes o **país** (Portugal ou Espanha). Podes mudá-lo no fim de *Supermercados* ›
-  **Mudar país e idioma**.
-- Em baixo há três separadores: **Supermercados**, **As minhas listas** e **Gastos**.
-- O botão **aA** muda o tamanho da letra (4 tamanhos).
+① **O carrinho do teu supermercado**: toca para ver os produtos e fazer a lista. O número verde diz quantos produtos
+já apontaste.
+
+② **Leitor de códigos**: lê o código de barras de um produto e diz-te se é saudável.
+
+③ **aA**: muda o tamanho da letra (4 tamanhos).
+
+④ **Listas em preparação**: as listas que começaste e ainda não guardaste.
+
+⑧ **Supermercados perto de ti**: o supermercado mais perto e como lá chegar.
+
+Em baixo, os três separadores: ⑤ **Supermercados**, ⑥ **As minhas listas** e ⑦ **Despesas**.
+
+<br clear="right">
 
 ## 2. Fazer uma lista
 
-1. Em **Supermercados**, toca no carrinho do teu supermercado.
-2. Os produtos estão organizados por corredores (separadores em cima). **Toca num produto para o adicionar**: a linha
-   fica colorida e aparecem **−** e **+** para mudar a quantidade.
-3. Usa a **pesquisa** para encontrar algo depressa. Tanto faz escrever com ou sem acentos, no plural ou no singular,
-   e se te enganares numa letra a app sugere o que querias dizer.
-4. Se não estiver no catálogo, carrega em **Adicionar "…" à lista**: fica no seu corredor e guardado no separador
-   **⭐ Os teus produtos** desse supermercado para a próxima vez.
-5. Os botões redondos ao lado da pesquisa filtram **sem glúten**, **sem lactose** e **sem açúcar** (segundo a
-   rotulagem).
-6. Carrega em **A tua lista** para a rever, dá-lhe um nome e **Guardar lista**.
+<img src="img/pt/super.jpg" width="260" align="right" alt="Produtos do supermercado">
 
-Enquanto não a guardares, a lista fica **em preparação**: vês em *Supermercados* › «Listas em preparação».
+① **Separadores**: os corredores do supermercado. Desliza para ver mais.
+
+② **Pesquisar**: escreve o que queres. Tanto faz com ou sem acentos, no plural ou no singular, e se te enganares numa
+letra a app sugere o que querias dizer.
+
+③ **Microfone**: dita a lista ([secção 3](#3-ditar-a-lista-com-a-voz)).
+
+④ **Sem glúten, sem lactose e sem açúcar**: filtram os produtos segundo a rotulagem.
+
+⑤ **Toca num produto para o adicionar**. A linha fica colorida e aparecem **−** e **+** para mudar a quantidade.
+
+⑥ **Ver lista**: revê o que levas e guarda-a.
+
+<br clear="right">
+
+<img src="img/pt/buscar.jpg" width="260" align="right" alt="Adicionar um produto que não está">
+
+**Não está no catálogo?** Escreve-o na pesquisa ① e carrega em ② **Adicionar «…» à lista**. Fica no seu corredor e
+guardado no separador **⭐ Os teus produtos** desse supermercado para a próxima vez.
+
+<br clear="right">
+
+<img src="img/pt/tu_lista.jpg" width="260" align="right" alt="A tua lista">
+
+Em **A tua lista**:
+
+① Toca num produto para mudar a quantidade ou retirá-lo. Com **Produto próprio** adicionas algo escrito à mão.
+
+② **Guardar**: dá um nome à lista e fica guardada em **As minhas listas**.
+
+<br clear="right">
 
 ## 3. Ditar a lista com a voz
 
-- Carrega no **microfone** na barra do supermercado e diz o que precisas, por exemplo:
-  *«dois de leite, pão, meia dúzia de ovos e papel higiénico»*.
-- Podes fazer pausas: o microfone continua a ouvir até carregares em **■** ou ficares um bocado calado.
-- Antes de adicionar, revês o que foi entendido nas caixas e podes mudar o produto com as setas.
-- Em **As minhas listas** › **Lista por voz** apontas uma lista tal como a dizes, sem procurar em nenhum supermercado.
+<img src="img/pt/voz.jpg" width="260" align="right" alt="Ditar a lista">
+
+Carrega no **microfone** e diz o que precisas, por exemplo: *«dois litros de leite, uma dúzia de ovos, pão e papel
+higiénico»*. Podes fazer pausas: continua a ouvir até carregares no botão vermelho **■**.
+
+① Tira a marca do que não quiseres adicionar.
+
+② Com as **setas** escolhes outro produto do catálogo.
+
+③ **Adicionar à lista**.
+
+Em **As minhas listas** › **Lista por voz** apontas uma lista tal como a dizes, sem procurar em nenhum supermercado.
+
+<br clear="right">
 
 ## 4. No supermercado: riscar o que apanhas
 
-- Abre a lista em **As minhas listas**. **Toca num produto para o riscar**: desce para **No carrinho**, no fim. Se te
-  enganares, toca nele aí e volta ao seu lugar.
-- Para mudar a quantidade ou apagar um produto, **mantém carregado** ou toca no número: em cima aparecem **−**, **+**
-  e apagar.
-- O carrinho em baixo conta o que levas («3 de 10 no carrinho»).
-- O ecrã não se apaga enquanto a lista está aberta.
-- Menu **⋮**: **Adicionar ou remover produtos**, **Restaurar lista** (tira os riscados para a próxima compra),
-  **Duplicar**, **Mudar nome**, **Enviar por WhatsApp** e **Eliminar lista**.
+<img src="img/pt/lista.jpg" width="260" align="right" alt="Lista no supermercado">
 
-## 5. Registar o talão e ver os gastos
+Abre a lista em **As minhas listas**. O ecrã não se apaga enquanto está aberta.
 
-- No fim, carrega em **Compra feita: registar talão** e escreve o **preço final** e o **número de artigos**. A foto
-  do talão é opcional.
-- Se ficou algo por riscar, escolhes **Deixar o que falta** (para comprar outro dia) ou **Começar de novo**.
-- Em **Gastos** vês o que gastaste cada mês, a comparação por supermercado e o preço médio por artigo. Toca num talão
-  para ver a foto, **corrigi-lo** (lápis) ou **enviar a foto**.
-- O botão **Excel** em cima exporta os talões para uma folha de cálculo.
-- Podes pôr um **limite de gasto por mês**: a barra fica laranja aos 80 % e vermelha quando passas, e a app avisa-te.
+① **Toca num produto para o riscar**: desce para **No carrinho** e o desenho voa para o carrinho. Se te enganares,
+toca nele aí e volta ao seu lugar. Para mudar a quantidade ou apagá-lo, **mantém-no carregado**.
 
-> Os preços da app vêm dos **teus talões**, não do catálogo: assim vês o que gastas de verdade.
+② O **carrinho** conta o que levas.
 
-## 6. Partilhar uma lista
+③ **Compra feita: registar talão** ao pagar ([secção 5](#5-registar-o-talão-e-ver-as-despesas)).
 
-- Menu **⋮** › **Enviar por WhatsApp**: envia a lista por secções (o riscado vai riscado).
-- Se quem a recebe também tem o Lista Compra: copia a mensagem inteira e em **As minhas listas** carrega em
-  **Colar recebida**. A lista fica guardada no telemóvel dele com os mesmos produtos.
-- Para ter **a mesma lista ao mesmo tempo em vários telemóveis**, vê a
-  [conta partilhada](#11-premium-conta-partilhada).
+④ **Menu ⋮**: mais opções.
+
+<br clear="right">
+
+<img src="img/pt/lista_menu.jpg" width="260" align="right" alt="Menu da lista">
+
+① **Enviar por WhatsApp** a lista.
+
+② **Adicionar ou remover produtos**.
+
+③ **Restaurar lista**: tira os riscados para a próxima compra.
+
+Também: **Mudar nome**, **Duplicar** e **Eliminar lista**.
+
+<br clear="right">
+
+## 5. Registar o talão e ver as despesas
+
+<img src="img/pt/ticket.jpg" width="260" align="right" alt="Registar talão">
+
+① **Preço final** do talão.
+
+② **Número de artigos** (a app propõe os que riscaste).
+
+③ **Foto do talão**, se a quiseres guardar (opcional).
+
+④ **Guardar**. Se ficou algo por riscar, escolhes **Deixar o que falta** (para outro dia) ou **Começar de novo**.
+
+> Os valores da app vêm dos **teus talões**: assim vês o que gastas de verdade.
+
+<br clear="right">
+
+<img src="img/pt/gastos.jpg" width="260" align="right" alt="Despesas">
+
+No separador **Despesas** vês o que gastaste cada mês, por supermercado e o preço médio por artigo.
+
+① **Excel**: descarrega os talões numa folha de cálculo.
+
+② **Limite de gasto por mês**: a barra fica laranja aos 80 % e vermelha quando passas, e a app avisa-te. Com o lápis
+mudas o limite.
+
+③ **+ Talão**: aponta uma compra sem lista.
+
+Toca num talão para ver a foto, **corrigi-lo** (lápis) ou **enviar a foto**.
+
+<br clear="right">
+
+## 6. As minhas listas e partilhar
+
+<img src="img/pt/mis_listas.jpg" width="260" align="right" alt="As minhas listas">
+
+① As tuas **listas guardadas**: toca para ir às compras.
+
+② **Lista por voz**: dita uma lista tal e qual, sem supermercado.
+
+③ **Colar recebida**: se alguém te enviar uma lista por WhatsApp a partir do Lista Compra, copia a mensagem inteira e
+carrega aqui. Fica guardada com os mesmos produtos.
+
+④ **Conta partilhada** (Premium): a mesma lista nos telemóveis de casa
+([secção 9](#9-outro-supermercado-definições-e-premium)).
+
+<br clear="right">
 
 ## 7. Ler o código de barras
 
-- Carrega no botão verde do **código de barras** em *Supermercados* e aponta para o código (ou escreve-o).
-- Vês uma **nota de 1 a 5 carrinhos**, o Nutri-Score, o grau de processamento, o semáforo de gorduras, açúcares e sal
-  por 100 g, e os aditivos.
-- Se em **Definições** marcaste as tuas **alergias e intolerâncias**, a app avisa: a vermelho se tem e a laranja se
-  pode ter vestígios.
-- **Adicionar à lista** pergunta o supermercado.
+<img src="img/pt/escaner.jpg" width="260" align="right" alt="Produto lido">
+
+Carrega no botão verde do **código de barras** no ecrã inicial e aponta para o código (ou escreve-o).
+
+Vês uma **nota de 1 a 5 carrinhos**, as etiquetas da embalagem, o **Nutri-Score**, se é muito **processado**, o
+semáforo de **açúcares, sal e gorduras** e os **aditivos**. Se em **Definições** marcares as tuas **alergias e
+intolerâncias**, a app avisa a vermelho se tem e a laranja se pode ter vestígios.
 
 > Informação orientativa com dados do Open Food Facts. Não é conselho médico: lê sempre o rótulo.
 
+<br clear="right">
+
 ## 8. Supermercados perto de ti
 
-- O cartão verde de *Supermercados* diz-te o supermercado mais perto. Na primeira vez pede autorização de
-  localização.
-- Lá dentro vês a lista por distância **de carro ou a pé**, se está **aberto ou fechado** e a que horas fecha ou
-  abre. Ao tocar numa loja: abrir no **Google Maps** ou **Waze**, ou ver os produtos.
-- Os horários com «(habitual)» ou «(aprox.)» são os normais dessa cadeia na tua zona: podem variar.
+<img src="img/pt/cerca.jpg" width="260" align="right" alt="Perto de ti">
 
-## 9. O teu próprio supermercado
+Na primeira vez pede autorização de localização.
 
-- O teu supermercado não está? Carrega no último carrinho, **Outro supermercado**, e dá-lhe nome e cor.
-- Tem os produtos básicos sem marca e tudo o que escreveres fica em **⭐ Os teus produtos**.
-- Mantém carregado o carrinho para mudar o nome ou a cor, ou eliminá-lo.
+① **De carro** ou ② **A pé**: ordena as lojas pelo caminho real, com os minutos.
 
-## 10. Definições
+③ Toca numa loja para ver o **horário** e abri-la no **Google Maps** ou no **Waze**.
 
-No fim de *Supermercados* › **Definições** (tudo grátis):
+Cada loja diz se está **aberta ou fechada** e a que horas fecha ou abre. «(habitual)» ou «(aprox.)» é o horário normal
+dessa cadeia na tua zona: pode variar.
+
+<br clear="right">
+
+## 9. Outro supermercado, Definições e Premium
+
+<img src="img/pt/inicio_final.jpg" width="260" align="right" alt="Fim do ecrã inicial">
+
+No fim do ecrã inicial:
+
+① **Outro supermercado**: cria a tua própria loja (frutaria, mercearia do bairro…) com nome e cor. Mantém carregado o
+carrinho para a mudar ou eliminar.
+
+② **Plano Premium** e ③ **Definições**.
+
+④ **Ajuda**: este guia.
+
+⑤ **Mudar país e idioma** (Portugal / Espanha).
+
+<br clear="right">
+
+<img src="img/pt/ajustes.jpg" width="260" align="right" alt="Definições">
+
+**Definições** (grátis):
 
 - **Dia das compras**: escolhe dias e hora e recebes um aviso. Com **Experimentar o aviso** confirmas que funciona.
-- **Sugestões de compra**: em *A tua lista* propõe o que costumas comprar e já está na altura.
+- **Sugestões de compra**: propõe o que costumas comprar e já está na altura.
 - **Alergias e intolerâncias**: para os avisos do leitor de códigos.
 - **Tema**: claro, escuro ou automático.
 
-## 11. Premium: conta partilhada
+<br clear="right">
 
-Com o Premium partilhas as compras com quem vive contigo (até **5 telemóveis**):
+<img src="img/pt/premium.jpg" width="260" align="right" alt="Plano Premium">
 
-- **A mesma lista em todos os telemóveis**: se alguém risca algo, os outros veem no momento.
-- **Cópia na nuvem** das listas e talões (as fotos ficam no telemóvel).
-- **Aviso do dia das compras para todos**.
+O **Premium** partilha as compras com quem vive contigo (até **5 telemóveis**): a mesma lista em todos os telemóveis
+(se alguém risca algo, os outros veem), cópia na nuvem e o aviso do dia das compras para todos.
 
-Como começar:
-
-1. *Supermercados* › **Plano Premium** › **Adere ao Premium** (por mês ou por ano).
+1. ① **Adere ao Premium** (por mês ou por ano).
 2. **Criar conta partilhada** e escreve o teu nome.
-3. Envia o **código de 12 letras** aos outros (WhatsApp ou copiar).
-4. Eles, em **Plano Premium** › **Criar ou entrar numa conta partilhada** › **Juntar-me com um código**.
-   **Basta uma pessoa pagar**: os outros entram de graça.
+3. Envia o **código de 12 letras** aos outros.
+4. Eles: **Plano Premium** › **Criar ou entrar numa conta partilhada** › **Juntar-me com um código**.
 
-## 12. Perguntas frequentes
+**Basta uma pessoa pagar**: os outros entram de graça.
 
-**Não encontro um produto.** Experimenta outra palavra. Se não estiver, carrega em **Adicionar "…" à lista**: fica em
+<br clear="right">
+
+## 10. Perguntas frequentes
+
+**Não encontro um produto.** Experimenta outra palavra. Se não estiver, carrega em **Adicionar «…» à lista**: fica em
 *Os teus produtos*.
 
-**Mudei de telemóvel ou reinstalei a app e paguei o Premium.** *Plano Premium* › **Já sou Premium: restaurar a
-compra**, com a mesma conta Google com que pagaste. Se tinhas conta partilhada, volta a entrar com o código: as listas
-estão na nuvem.
+**Mudei de telemóvel ou reinstalei a app e pagava o Premium.** *Plano Premium* › **Já sou Premium: restaurar a
+compra**, com a mesma conta Google. Se tinhas conta partilhada, volta a entrar com o código: as listas estão na nuvem.
 
 **Como cancelo a subscrição?** *Plano Premium* › **Gerir ou cancelar a subscrição**, ou no Google Play › a tua foto ›
 *Pagamentos e subscrições*. Continuas Premium até ao fim do período pago.
@@ -149,10 +250,10 @@ sozinha.
 **Não recebo o aviso do dia das compras.** Confirma que as notificações do Lista Compra estão ativas nas definições do
 telemóvel e que a poupança de bateria não fecha a app. Usa **Experimentar o aviso**.
 
-**O microfone não me percebe.** A app usa o reconhecimento de voz do telemóvel: confirma que tens o idioma instalado e
+**O microfone não me percebe.** A app usa o reconhecimento de voz do telemóvel: confirma que tem o idioma instalado e
 que a app tem autorização para o microfone.
 
-**«Perto de ti» não encontra lojas.** Confirma que a localização está ativa e que há ligação à internet.
+**«Perto de ti» não encontra lojas.** Confirma que a localização está ativa e que há internet.
 
 **Onde ficam os meus dados?** No teu telemóvel. Só se usares a conta partilhada é que as listas e os talões (sem fotos)
 ficam também na nuvem, apenas para os telemóveis da tua conta. [Política de privacidade](privacidade.md).
