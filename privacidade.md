@@ -28,8 +28,8 @@ tenham uma cópia (base legal: prestar-lhe o serviço que pede ao ativá-la). Qu
 e alterar os seus dados: dê-o só a quem quiser.
 
 Os dados são conservados enquanto a conta existir. Ao sair dela, o seu telemóvel deixa de receber e enviar dados
-(o que é seu continua no telemóvel); quando sai o último telemóvel, tudo o que é da conta é apagado do servidor.
-Também nos pode pedir que a apaguemos escrevendo para listcomprapp@gmail.com com o código da conta.
+(o que é seu continua no telemóvel); quando sai o último telemóvel, ou se quem paga a fechar para todos, tudo o que
+é da conta é apagado do servidor. Também nos pode pedir que a apaguemos escrevendo para listcomprapp@gmail.com com o código da conta.
 
 O servidor pertence a um fornecedor de alojamento na nuvem que trata os dados por nossa conta. Se os tratasse
 fora do Espaço Económico Europeu, seria com as garantias exigidas pelo RGPD (cláusulas contratuais-tipo).

@@ -27,8 +27,8 @@ una copia (base legal: prestarte el servicio que pides al activarla). Quien teng
 ver y cambiar sus datos: dáselo solo a quien quieras.
 
 Se conservan mientras exista la cuenta. Al salir de ella, tu móvil deja de recibir y enviar datos (lo tuyo sigue
-en tu móvil); cuando sale el último móvil, se borra del servidor todo lo de la cuenta. También puedes pedirnos que
-la borremos escribiendo a listcomprapp@gmail.com con el código de la cuenta.
+en tu móvil); cuando sale el último móvil, o si quien paga la cierra para todos, se borra del servidor todo lo de la
+cuenta. También puedes pedirnos que la borremos escribiendo a listcomprapp@gmail.com con el código de la cuenta.
 
 El servidor es de un proveedor de alojamiento en la nube que trata los datos por encargo nuestro. Si los tratara
 fuera del Espacio Económico Europeo, sería con las garantías que exige el RGPD (cláusulas contractuales tipo).

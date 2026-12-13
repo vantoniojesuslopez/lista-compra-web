@@ -261,6 +261,9 @@ compra**, com a mesma conta Google. Se tinhas conta partilhada, volta a entrar c
 **A conta partilhada diz «Em pausa».** Ninguém na conta tem o Premium ativo. Quando alguém o renovar, volta a funcionar
 sozinha.
 
+**Como deixo de partilhar?** Na nuvem ☁ › **Sair da conta partilhada** (os outros continuam). Quem paga o Premium
+tem também **Fechar a conta para todos**: a cópia na nuvem é apagada e as listas e os talões ficam em cada telemóvel.
+
 **Não recebo o aviso do dia das compras.** Confirma que as notificações do Lista Compra estão ativas nas definições do
 telemóvel e que a poupança de bateria não fecha a app. Usa **Experimentar o aviso**.
 

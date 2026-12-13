@@ -260,6 +260,10 @@ foto › *Pagos y suscripciones*. Sigues siendo Premium hasta el final del perio
 **La cuenta compartida dice «En pausa».** Nadie de la cuenta tiene Premium activo. Cuando alguien lo renueve, vuelve
 a funcionar sola.
 
+**¿Cómo dejo de compartir?** En la nube ☁ › **Salir de la cuenta compartida** (los demás siguen). Quien paga Premium
+tiene además **Cerrar la cuenta para todos**: se borra la copia de la nube y las listas y los tickets se quedan en cada
+móvil.
+
 **No me llega el aviso del día de la compra.** Revisa que las notificaciones de Lista Compra estén activadas en los
 ajustes del móvil y que el ahorro de batería no cierre la app. Usa **Probar el aviso**.
 
